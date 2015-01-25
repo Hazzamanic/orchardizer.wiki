@@ -1,4 +1,6 @@
 ## In progress
+* Generate part with no driver option (editor template handled by Handler)
+* Module author/description fields
 * Add the OrchardFeature attribute
 * Automatically injection services into the constructor (using Roslyn)
 
